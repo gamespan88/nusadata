@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaData — Indonesia in Numbers</title>
+<meta name="description" content="NusaData — Indonesia in Numbers: 45 national statistics indicators for Indonesia across 9 topics, from World Bank World Development Indicators retrieved 2026-11-29.">
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#/" aria-label="NusaData — dashboard">
+      <svg class="brand-mark" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+        <rect x="1" y="1" width="34" height="34" rx="8" fill="#0e5e52"></rect>
+        <rect x="8" y="20" width="5" height="8" rx="1" fill="#f7f5f0"></rect>
+        <rect x="15.5" y="15" width="5" height="13" rx="1" fill="#f7f5f0"></rect>
+        <rect x="23" y="10" width="5" height="18" rx="1" fill="#c19a1f"></rect>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">NusaData</span>
+        <span class="brand-tag">Indonesia in Numbers</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#/" data-nav="home">Dashboard</a>
+      <div class="nav-topics">
+        <button type="button" id="topicsBtn" class="nav-topics-btn" aria-haspopup="true" aria-expanded="false">Topics <span aria-hidden="true">▾</span></button>
+        <div class="topics-menu" id="topicsMenu" hidden>
+          <a href="#/topic/demography">Population &amp; Demography</a>
+          <a href="#/topic/economy">Economy</a>
+          <a href="#/topic/trade">Trade &amp; Investment</a>
+          <a href="#/topic/labour">Labour</a>
+          <a href="#/topic/poverty">Poverty &amp; Inequality</a>
+          <a href="#/topic/health">Health</a>
+          <a href="#/topic/education">Education</a>
+          <a href="#/topic/environment">Energy &amp; Environment</a>
+          <a href="#/topic/technology">Technology &amp; Transport</a>
+        </div>
+      </div>
+      <a href="#/explore" data-nav="explore">Data Explorer</a>
+      <a href="#/compare" data-nav="compare">Compare</a>
+      <a href="#/sources" data-nav="sources">Sources</a>
+      <a href="#/about" data-nav="about">About</a>
+    </nav>
+    <div class="search-box">
+      <input id="searchInput" type="search" placeholder="Search 45 indicators…" aria-label="Search indicators" autocomplete="off">
+      <div id="searchResults" class="search-results" hidden></div>
+    </div>
+  </div>
+</header>
+
+<main id="view" class="wrap"></main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Data: World Bank — World Development Indicators, retrieved 2026-11-29 · CC BY 4.0</p>
+    <p>Last updated 2026-11-29. Gaps in a series are years the source does not publish — they are shown as gaps, never filled in.</p>
+    <p>NusaData is an independent presentation of public data; it is not affiliated with BPS-Statistics Indonesia or the World Bank. See <a href="#/sources">Methodology &amp; Sources</a>.</p>
+  </div>
+</footer>
+
+<script src="data/stats.js"></script>
+<script src="lib/format.js"></script>
+<script src="lib/store.js"></script>
+<script src="lib/charts.js"></script>
+<script src="ui/app.js"></script>
+</body>
+</html>
